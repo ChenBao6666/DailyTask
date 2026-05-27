@@ -1,0 +1,19 @@
+name: DailyTask
+version: 1.0.0
+author: Administrator
+main: com.example.dailytask.DailyTask
+api-version: "1.21"
+description: Daily task plugin with multiple task types and rarity system
+folia-supported: true
+permissions:
+  dailytask.use:
+    description: Allows using daily task commands and GUI
+    default: true
+  dailytask.admin:
+    description: Allows managing daily tasks
+    default: op
+commands:
+  dailytask:
+    description: Daily task management
+    aliases: [dtask, dt]
+    usage: /<command> [list|claim|reload|admin]
